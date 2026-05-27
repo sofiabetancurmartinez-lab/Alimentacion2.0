@@ -110,7 +110,7 @@ st.markdown("""
     Toca el botón y di la palabra 
     <span class="food-word">"food"</span> 
     para darle alimento a tu mascota 🐾 y di la palabra 
-    <span class="stop">"food"</span> 
+    <span class="stop-word">"stop"</span> 
     para detenerlo 🐾
 </div>
 """, unsafe_allow_html=True)
